@@ -51,5 +51,6 @@
   "40972733d93fe0105e3a4d82081d1ce246834caeae1954ec64346a5d61008295": "projects/CefSharp.BrowserSubprocess.exe",
   "fc9f691840368ea493fc2a0a3f4eabfc5f62bd290114e60f9fa4019f0bcfcc2b": "projects/FullscreenApp.exe",
   "d272c6ce591974d67abbdbc5f7442717142d448b951c6aea74536854c7bb77d4": "projects/RetroPlayBox.exe",
-  "bf8598346e5ea7c0e15847ac43fea2bbf48c4ad8e7b36e19d5ad1c741f74e277": "detections/pc-manager.exe"
+  "bf8598346e5ea7c0e15847ac43fea2bbf48c4ad8e7b36e19d5ad1c741f74e277": "detections/pc-manager.exe",
+  "211a7707caf958c21ed5c47461beab54f4b05ffe29cea9d3e2125122c7243b92": "Playnite_x64_20261202/updater.exe"
 }
