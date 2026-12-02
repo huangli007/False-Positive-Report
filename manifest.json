@@ -58,5 +58,6 @@
   "49e9107237e7348f58099b2d4144df32409875da801df718ff84f0afdd99b511": "Playnite_x64_20261202/libwebp.dll",
   "d94b3ec4852193a85c4ff123fe411542b2ecd4efe74bd451ed19185ec15c6524": "Playnite_x64_20261202/libwebpdemux.dll",
   "9fe7456da89f6e227fc0436919311df384b2474fdafa670f9d80f27bc1c1db74": "Playnite_x64_20261202/Cemu_release.exe",
-  "c43967d99ceb40294ccd5c0847185f46e868ac7479de1ca96fad788e5ae1f27c": "Playnite_x64_20261202/dosbox_pure_libretro.dll"
+  "c43967d99ceb40294ccd5c0847185f46e868ac7479de1ca96fad788e5ae1f27c": "Playnite_x64_20261202/dosbox_pure_libretro.dll",
+  "dddd7e6f37a9479da7c4137b2252eb5a974d33f41193937ef7eaf27ab2bd4213": "Playnite_x64_20261202/opera_libretro.dll"
 }
