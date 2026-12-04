@@ -60,5 +60,7 @@
   "9fe7456da89f6e227fc0436919311df384b2474fdafa670f9d80f27bc1c1db74": "Playnite_x64_20261202/Cemu_release.exe",
   "c43967d99ceb40294ccd5c0847185f46e868ac7479de1ca96fad788e5ae1f27c": "Playnite_x64_20261202/dosbox_pure_libretro.dll",
   "dddd7e6f37a9479da7c4137b2252eb5a974d33f41193937ef7eaf27ab2bd4213": "Playnite_x64_20261202/opera_libretro.dll",
-  "13999bcd724b1c5a737db1ab3f043dddb4a2e37b8146241c5cee292d1e66b23d": "detections/chorus.dll"
+  "13999bcd724b1c5a737db1ab3f043dddb4a2e37b8146241c5cee292d1e66b23d": "detections/chorus.dll",
+  "dc3cbc6909b46f279f022dbf4e82f0b5f14501d96031a86a6c248312a20866a8": "detections/GameAI-Assistant.exe",
+  "d83debee135734d4722a0ff050985fcc19505287568eb4d63a0ab92e2534fd8c": "detections/Playnite.dll"
 }
