@@ -64,5 +64,6 @@
   "dc3cbc6909b46f279f022dbf4e82f0b5f14501d96031a86a6c248312a20866a8": "detections/GameAI-Assistant.exe",
   "d83debee135734d4722a0ff050985fcc19505287568eb4d63a0ab92e2534fd8c": "detections/Playnite.dll",
   "d4bf52f5afd92f18052a163314597fd5b155f4ee7bf72b3f329430043af4914d": "detections/qwindows.dll",
-  "8c206c67737ec5eedfb31fe3ecf70085a822b52a0099e424b1c5ec326fb451e2": "detections/RestSharp.dll"
+  "8c206c67737ec5eedfb31fe3ecf70085a822b52a0099e424b1c5ec326fb451e2": "detections/RestSharp.dll",
+  "97554800b88eb5f7cae3d258ef8ca51948e671cf6cd76cda22f79b5762a2e4e9": "detections/Ryujinx.Common.dll"
 }
