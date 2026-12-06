@@ -67,5 +67,6 @@
   "8c206c67737ec5eedfb31fe3ecf70085a822b52a0099e424b1c5ec326fb451e2": "detections/RestSharp.dll",
   "97554800b88eb5f7cae3d258ef8ca51948e671cf6cd76cda22f79b5762a2e4e9": "detections/Ryujinx.Common.dll",
   "276a5fade471ebb046296bac4650c30fce2d1167de6d2963cbd5eb9e0221e363": "detections/updater-stub.exe",
-  "59d8d5532245cf2bca6ea8ad99afa5e37a68260128b3225e727c864be6f9d996": "detections/vibrato.dll"
+  "59d8d5532245cf2bca6ea8ad99afa5e37a68260128b3225e727c864be6f9d996": "detections/vibrato.dll",
+  "81ea8dba7c9724aaebd0bd2b690c8adddce1cf7c4b389700cac4145fd0793250": "RetroPlayBox1203_未签名_/DiscordRPC.dll"
 }
