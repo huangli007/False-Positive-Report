@@ -73,5 +73,6 @@
   "c9597966fe8db459e2d1cc0fefe5c070f10957349c4dd3daab211219eb75f933": "Agent_X3_Test/dsoffice.exe",
   "c7322f98d1fafb93a8b675b6f923e6e4781909c4731b9721d4d268c23df8b2ed": "RetroPlayBox1207/RetroPlayBox.exe",
   "2eb7ed66c1eb78f2d68b20252767f176fa2061dd1b26b2ba9d740d9951fb6b33": "RetroPlayBox1207/Playnite.dll",
-  "c88a8ad4cff044f49652b02aa825312a39f6c9c9eebfbc5a166eaf8029972d9e": "RetroPlayBox1207/Ryujinx.Common.dll"
+  "c88a8ad4cff044f49652b02aa825312a39f6c9c9eebfbc5a166eaf8029972d9e": "RetroPlayBox1207/Ryujinx.Common.dll",
+  "f3a59534aef31226bc6f2c0e2b0869635398a9f07ab1e4fe8bb87d117b1a5247": "RetroPlayBox1207/sslproto.pyc"
 }
